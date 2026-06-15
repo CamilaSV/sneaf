@@ -1,5 +1,5 @@
 63f7b34db8d8cdea90c76aacccf841ec
-::res://::1780801383
+::res://::1781489462
 icon.svg::CompressedTexture2D::1427373042197482263::1780797951::1780801383::1::::<><><>0<>0<>a3a9a9af46616fa8012acbfa8e434ab3<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 ::res://assets/::1780801378
 LICENSE & CREDITS.txt::TextFile::-1::1780801378::0::1::::<><><>0<>0<><>::
@@ -27,8 +27,8 @@ world_tileset.png::CompressedTexture2D::4500272436709071231::1780801378::1780801
 leaf.png::CompressedTexture2D::2542645582438797145::1780801452::1780801452::1::::<><><>0<>0<>f895ec74671d7faac2dd5b88678b9023<>res://.godot/imported/leaf.png-12032b2e54bf82d129a6a4e8386600b4.ctex::
 snail.png::CompressedTexture2D::5057805107435319886::1780801452::1780801452::1::::<><><>0<>0<>be38a2614f5876adaa8659ec49d4a88e<>res://.godot/imported/snail.png-5dcdaa1f2dc6df48a066adde5bc62899.ctex::
 spike.png::CompressedTexture2D::8306674939635545852::1780801452::1780801452::1::::<><><>0<>0<>54dac4f5de4454ad54c76389fe611da4<>res://.godot/imported/spike.png-651eefdbd2c863b13a5aade40db35527.ctex::
-::res://scenes/::1780801378
+::res://scenes/::1780801952
 game.tscn::PackedScene::5446566030207268360::1780801378::0::1::::<><><>0<>0<><>::uid://k3e5utnq00r5::::res://scenes/player.tscn
-player.tscn::PackedScene::759988535713551084::1780801378::0::1::::<><><>0<>0<><>::uid://dba5srn3komuq::::res://assets/sprites/knight.png<>uid://dbtxuv2fuqf5::::res://scripts/player.gd
+player.tscn::PackedScene::759988535713551084::1780801952::0::1::::<><><>0<>0<><>::uid://dbtxuv2fuqf5::::res://scripts/player.gd<>uid://cecbktya3rh0y::::res://assets/sprites/sneaf assets/snail.png
 ::res://scripts/::1780801378
 player.gd::GDScript::213826688932670872::1780801378::0::1::::<>CharacterBody2D<><>0<>0<><>::

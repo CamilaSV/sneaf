@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://v3yvu66u18ul"]
+
+[ext_resource type="Script" uid="uid://bqks2sghix1n5" path="res://scripts/leaf.gd" id="1_4r3pj"]
+[ext_resource type="Texture2D" uid="uid://bchxabpotrlsr" path="res://assets/sprites/sneaf assets/leaf.png" id="1_wmchb"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_4r3pj"]
+radius = 7.0
+height = 16.0
+
+[node name="leaf" type="Area2D" unique_id=1816265511]
+collision_mask = 2
+script = ExtResource("1_4r3pj")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=270876049]
+texture = ExtResource("1_wmchb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=909587507]
+position = Vector2(-1, 0)
+shape = SubResource("CapsuleShape2D_4r3pj")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

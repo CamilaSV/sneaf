@@ -7,6 +7,8 @@
 height = 28.0
 
 [node name="Player" type="CharacterBody2D" unique_id=215447627]
+z_index = 5
+collision_layer = 2
 script = ExtResource("1_g2els")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=730396183]
@@ -14,6 +16,7 @@ position = Vector2(0, -16)
 texture = ExtResource("2_g2els")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=178288021]
+z_index = 5
 position = Vector2(0, -10)
 rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_qhqgy")
